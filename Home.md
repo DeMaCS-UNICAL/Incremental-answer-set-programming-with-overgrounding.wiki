@@ -156,3 +156,7 @@ NO INCREMENTAL_30 |
 | output_30 | 147,015625 |
 
 </td></tr> </table>
+
+MEMORY PEAKS |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/memory_peaks.PNG) |
