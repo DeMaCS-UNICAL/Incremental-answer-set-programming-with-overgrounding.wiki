@@ -2,6 +2,7 @@
 
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
+## Comparison between incremental and no-incremental grounder performance with size 10 
 <table>
 <tr><th>INCREMENTAL_10 </th><th>NO INCREMENTAL_10</th></tr>
 <tr><td>
@@ -135,6 +136,7 @@ INCREMENTAL_30 |
 NO INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
+
 
 <table>
 <tr><th>MEMORY PEAKS (mb)</th></tr>
