@@ -4,9 +4,9 @@
 
 # Table of Contents
 1. [Time consuming](#time)<br/>
- 1.1. [Size 10](#size10)<br/>
- 1.2. [Size 20](#size20)<br/>
- 1.3. [Size 30](#size30)
+ 1.1. [Size 10](#size10) - [Plot 10](#plot10)<br/>
+ 1.2. [Size 20](#size20) - [Plot 20](#plot20)<br/>
+ 1.3. [Size 30](#size30) - [Plot 30](#plot30)
 2. [Memory consuming](#memory)<br/>
  2.2. [Size 10, 20, 30](#allmemory)
 
@@ -48,6 +48,8 @@
 | 9 | 64,3113 | 0,574 | 0,57 | 64,8853 | 64,8813 |
 
 </td></tr> </table>
+
+<a name="plot10"></a>
 
 INCREMENTAL_10 |
 :-------------------------: |
@@ -94,6 +96,8 @@ NO INCREMENTAL_10 |
 
 </td></tr> </table>
 
+<a name="plot20"></a>
+
 INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_20.PNG) |
@@ -138,6 +142,8 @@ NO INCREMENTAL_20 |
 | 9 | 64,3113 | 0,574 | 0,57 | 64,8853 | 64,8813 |
 
 </td></tr> </table>
+
+<a name="plot30"></a>
 
 INCREMENTAL_30 |
 :-------------------------: |
