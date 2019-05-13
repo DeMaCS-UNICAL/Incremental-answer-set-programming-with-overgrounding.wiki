@@ -2,7 +2,17 @@
 
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
-## Comparison between incremental and no-incremental grounder performance with size 10 
+# Table of Contents
+1. [Time consuming](#time)<br/>
+ 1.1. [Size 10](#size10)<br/>
+ 1.2. [Size 20](#size20)<br/>
+ 1.3. [Size 30](#size30)
+2. [Memory consuming](#memory)<br/>
+ 2.2. [Size 10, 20, 30](#allmemory)
+
+
+## TIME CONSUMING REPORT <a name="time"></a>
+### Comparison between incremental and no-incremental grounder performance with size 10 <a name="size10"></a>
 <table>
 <tr><th>INCREMENTAL_10 </th><th>NO INCREMENTAL_10</th></tr>
 <tr><td>
@@ -47,7 +57,7 @@ NO INCREMENTAL_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
 
-
+### Comparison between incremental and no-incremental grounder performance with size 20 <a name="size20"></a>
 <table>
 <tr><th>INCREMENTAL_20 </th><th>NO INCREMENTAL_20</th></tr>
 <tr><td>
@@ -92,7 +102,7 @@ NO INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
 
-
+### Comparison between incremental and no-incremental grounder performance with size 30 <a name="size30"></a>
 <table>
 <tr><th>INCREMENTAL_30 </th><th>NO INCREMENTAL_30</th></tr>
 <tr><td>
@@ -137,16 +147,17 @@ NO INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
-
+## MEMORY CONSUMING REPORT <a name="memory"></a>
+### Comparison between memory usage of the incremental and no-incremental system with size 10, 20 and 30 <a name="allmemory"></a>
 <table>
 <tr><th>MEMORY PEAKS (mb)</th></tr>
 <tr><td>
 
 | SIZE| INCREMENTAL | NO INCREMENTAL |
 | ------------- | ------------- | ------------- |
-| output_10 | 31,68359375 | 16,2734375 |
-| output_20 | 129,3164063 | 59,79296875 |
-| output_30 | 319,4742188 | 147,015625 |
+| distance_10 | 31,68359375 | 16,2734375 |
+| distance_20 | 129,3164063 | 59,79296875 |
+| distance_30 | 319,4742188 | 147,015625 |
 
 </td></tr> </table>
 
