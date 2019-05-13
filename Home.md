@@ -136,24 +136,15 @@ NO INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
-
 <table>
-<tr><th>INCREMENTAL </th><th>NO INCREMENTAL</th></tr>
+<tr><th>MEMORY PEAKS (mb)</th></tr>
 <tr><td>
 
-| SIZE| MEMORY PEAKS (mb) |
-| ------------- | ------------- |
-| output_10 | 31,68359375 |
-| output_20 | 129,3164063 |
-| output_30 | 319,4742188 |
-
-</td><td>
-
-| SIZE | MEMORY PEAKS (mb) |
-| ------------- | ------------- |
-| output_10 | 16,2734375 |
-| output_20 | 59,79296875 |
-| output_30 | 147,015625 |
+| SIZE| INCREMENTAL | NO INCREMENTAL |
+| ------------- | ------------- | ------------- |
+| output_10 | 31,68359375 | 16,2734375 |
+| output_20 | 129,3164063 | 59,79296875 |
+| output_30 | 319,4742188 | 147,015625 |
 
 </td></tr> </table>
 
