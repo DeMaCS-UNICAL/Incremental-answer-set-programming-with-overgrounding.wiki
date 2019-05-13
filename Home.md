@@ -38,9 +38,13 @@
 
 </td></tr> </table>
 
-INCREMENTAL_10 | NO INCREMENTAL_10
-:-------------------------: | :-------------------------:
-![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_10.PNG)  |  ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
+INCREMENTAL_10 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_10.PNG) |
+
+NO INCREMENTAL_10 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
 
 
 <table>
@@ -79,9 +83,13 @@ INCREMENTAL_10 | NO INCREMENTAL_10
 
 </td></tr> </table>
 
-INCREMENTAL_20 | NO INCREMENTAL_20
-:-------------------------: | :-------------------------:
-![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_20.PNG)  |  ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
+INCREMENTAL_20 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_20.PNG) |
+
+NO INCREMENTAL_20 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
 
 
 <table>
@@ -120,9 +128,13 @@ INCREMENTAL_20 | NO INCREMENTAL_20
 
 </td></tr> </table>
 
-INCREMENTAL_30 | NO INCREMENTAL_30
-:-------------------------: | :-------------------------:
-![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_30.PNG)  |  ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
+INCREMENTAL_30 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_30.PNG) |
+
+NO INCREMENTAL_30 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
 
 <table>
