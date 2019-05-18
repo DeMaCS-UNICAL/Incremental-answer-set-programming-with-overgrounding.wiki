@@ -3,15 +3,15 @@
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
 # Table of Contents
-1. [Time consuming](#time)<br/>
+1. [Time performance](#time)<br/>
  1.1. [Size 10](#size10) - [Plot 10](#plot10)<br/>
  1.2. [Size 20](#size20) - [Plot 20](#plot20)<br/>
  1.3. [Size 30](#size30) - [Plot 30](#plot30)
-2. [Memory consuming](#memory)<br/>
+2. [Memory performance](#memory)<br/>
  2.2. [Size 10, 20, 30](#allmemory)
 
 
-## TIME CONSUMING REPORT <a name="time"></a>
+## TIME CONSUMPTION REPORT <a name="time"></a>
 ### Comparison between incremental and no-incremental grounder performance with size 10 <a name="size10"></a>
 <table>
 <tr><th>INCREMENTAL_10 </th><th>NO INCREMENTAL_10</th></tr>
@@ -153,7 +153,7 @@ NO INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
-## MEMORY CONSUMING REPORT <a name="memory"></a>
+## MEMORY CONSUMPTION REPORT <a name="memory"></a>
 ### Comparison between memory usage of the incremental and no-incremental system with size 10, 20 and 30 <a name="allmemory"></a>
 <table>
 <tr><th>MEMORY PEAKS (mb)</th></tr>
