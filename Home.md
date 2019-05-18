@@ -12,7 +12,7 @@
 
 
 ## TIME CONSUMPTION REPORT <a name="time"></a>
-### Comparison between incremental and no-incremental grounder performance with size 10 <a name="size10"></a>
+### Comparison between incremental and non-incremental grounder performance with size 10 <a name="size10"></a>
 <table>
 <tr><th>INCREMENTAL_10 </th><th>NO INCREMENTAL_10</th></tr>
 <tr><td>
