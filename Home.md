@@ -14,7 +14,7 @@
 ## TIME CONSUMPTION REPORT <a name="time"></a>
 ### Comparison between incremental and non-incremental grounder performance with size 10 <a name="size10"></a>
 <table>
-<tr><th>INCREMENTAL_10 </th><th>NO INCREMENTAL_10</th></tr>
+<tr><th>INCREMENTAL_10 </th><th>NON-INCREMENTAL_10</th></tr>
 <tr><td>
 
 | IT | IDLV | CLASP | WASP | IDLV + CLASP | IDLV + WASP |
@@ -55,13 +55,13 @@ INCREMENTAL_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_10.PNG) |
 
-NO INCREMENTAL_10 |
+NON-INCREMENTAL_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
 
-### Comparison between incremental and no-incremental grounder performance with size 20 <a name="size20"></a>
+### Comparison between incremental and non-incremental grounder performance with size 20 <a name="size20"></a>
 <table>
-<tr><th>INCREMENTAL_20 </th><th>NO INCREMENTAL_20</th></tr>
+<tr><th>INCREMENTAL_20 </th><th>NON-INCREMENTAL_20</th></tr>
 <tr><td>
 
 | IT | IDLV | CLASP | WASP | IDLV + CLASP | IDLV + WASP |
@@ -102,13 +102,13 @@ INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_20.PNG) |
 
-NO INCREMENTAL_20 |
+NON-INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
 
-### Comparison between incremental and no-incremental grounder performance with size 30 <a name="size30"></a>
+### Comparison between incremental and non-incremental grounder performance with size 30 <a name="size30"></a>
 <table>
-<tr><th>INCREMENTAL_30 </th><th>NO INCREMENTAL_30</th></tr>
+<tr><th>INCREMENTAL_30 </th><th>NON-INCREMENTAL_30</th></tr>
 <tr><td>
 
 | IT | IDLV | CLASP | WASP | IDLV + CLASP | IDLV + WASP |
@@ -149,17 +149,17 @@ INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/incremental_30.PNG) |
 
-NO INCREMENTAL_30 |
+NON-INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
 ## MEMORY CONSUMPTION REPORT <a name="memory"></a>
-### Comparison between memory usage of the incremental and no-incremental system with size 10, 20 and 30 <a name="allmemory"></a>
+### Comparison between memory usage of the incremental and non-incremental system with size 10, 20 and 30 <a name="allmemory"></a>
 <table>
 <tr><th>MEMORY PEAKS (mb)</th></tr>
 <tr><td>
 
-| SIZE| INCREMENTAL | NO INCREMENTAL |
+| SIZE| INCREMENTAL | NON-INCREMENTAL |
 | ------------- | ------------- | ------------- |
 | size_10 | 31,68359375 | 16,2734375 |
 | size_20 | 129,3164063 | 59,79296875 |
