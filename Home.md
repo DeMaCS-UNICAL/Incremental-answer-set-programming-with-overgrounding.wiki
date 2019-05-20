@@ -59,6 +59,10 @@ NON-INCREMENTAL_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
 
+COMPARISON_SIZE_10 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_10.png)
+
 ### Comparison between incremental and non-incremental grounder performance with size 20 <a name="size20"></a>
 <table>
 <tr><th>INCREMENTAL_20 </th><th>NON-INCREMENTAL_20</th></tr>
@@ -105,6 +109,10 @@ INCREMENTAL_20 |
 NON-INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
+
+COMPARISON_SIZE_20 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_20.png)
 
 ### Comparison between incremental and non-incremental grounder performance with size 30 <a name="size30"></a>
 <table>
@@ -156,8 +164,6 @@ NON-INCREMENTAL_30 |
 COMPARISON_SIZE_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_30.png)
-
-
 
 
 ## MEMORY CONSUMPTION REPORT <a name="memory"></a>
