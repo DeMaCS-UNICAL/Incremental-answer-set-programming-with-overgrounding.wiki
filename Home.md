@@ -59,6 +59,10 @@ NON-INCREMENTAL_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_10.PNG)
 
+TOTAL NUMBER OF RULES AFTER EACH SHOT|
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/rules_10.png)
+
 COMPARISON_SIZE_10 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_10.png)
@@ -110,6 +114,10 @@ NON-INCREMENTAL_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_20.PNG)
 
+TOTAL NUMBER OF RULES AFTER EACH SHOT|
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/rules_20.png)
+
 COMPARISON_SIZE_20 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_20.png)
@@ -160,6 +168,10 @@ INCREMENTAL_30 |
 NON-INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
+
+TOTAL NUMBER OF RULES AFTER EACH SHOT|
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/rules_30.png)
 
 COMPARISON_SIZE_30 |
 :-------------------------: |
