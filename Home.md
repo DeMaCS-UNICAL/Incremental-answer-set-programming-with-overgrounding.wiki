@@ -153,6 +153,13 @@ NON-INCREMENTAL_30 |
 :-------------------------: |
 ![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/no_incremental_30.PNG)
 
+COMPARISON_SIZE_30 |
+:-------------------------: |
+![](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding/blob/master/benchmark/images/size_30.png)
+
+
+
+
 ## MEMORY CONSUMPTION REPORT <a name="memory"></a>
 ### Comparison between memory usage of the incremental and non-incremental system with size 10, 20 and 30 <a name="allmemory"></a>
 <table>
