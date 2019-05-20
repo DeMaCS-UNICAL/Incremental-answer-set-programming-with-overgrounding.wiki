@@ -2,6 +2,9 @@
 
 **e-mail:** lastname@mat.unical.it - [https://www.mat.unical.it](https://www.mat.unical.it)
 
+**I-DLV Incremental Standalone version:** 
+Please, refer to our code page in order to get the encodings and the binary of **I-DLV-incremental** - [code page](https://github.com/DeMaCS-UNICAL/Incremental-answer-set-programming-with-overgrounding)
+
 # Table of Contents
 1. [Time performance](#time)<br/>
  1.1. [Size 10](#size10) - [Plot 10](#plot10)<br/>
